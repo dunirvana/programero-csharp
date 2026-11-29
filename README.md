@@ -21,6 +21,7 @@ docker compose run --rm tests
 |---|---|
 | [2026-11-rate-limiting-minimal-apis](2026-11-rate-limiting-minimal-apis/) | [Rate limiting com Minimal APIs](https://programero.blogspot.com/2026/11/rate-limiting-minimal-apis.html) |
 | [2026-11-background-service-channel](2026-11-background-service-channel/) | [Fila em memória com BackgroundService e Channel](https://programero.blogspot.com/2026/11/background-service-channel.html) |
+| [2026-11-health-checks-liveness-readiness](2026-11-health-checks-liveness-readiness/) | [Health checks: liveness e readiness no ASP.NET Core](https://programero.blogspot.com/2026/11/health-checks-liveness-readiness.html) |
 
 ## Problema e solução
 
