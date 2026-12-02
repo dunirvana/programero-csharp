@@ -13,4 +13,4 @@ ENTRYPOINT ["dotnet", "HealthDemo.dll"]
 FROM mcr.microsoft.com/dotnet/sdk:11.0 AS tests
 WORKDIR /repo
 COPY . .
-ENTRYPOINT ["dotnet", "test", "tests/HealthDemo.Tests"]
+ENTRYPOINT ["dotnet", "test", "--project", "tests/HealthDemo.Tests"]
